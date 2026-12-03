@@ -1,0 +1,43 @@
+{
+  "name": "retaining-wall-srw-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript geometry & material calculator for straight, curved & circular segmental retaining walls (SRW blocks, caps, #57 drainage stone, geotextile & geogrid).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kaiyi Lu / GradeWall Studio",
+  "homepage": "https://retainingwallblockcalculator.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaiyilu/retaining-wall-srw-math.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kaiyilu/retaining-wall-srw-math/issues"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types test/srw.test.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit --strict"
+  },
+  "keywords": [
+    "retaining-wall",
+    "srw",
+    "hardscape",
+    "civil-engineering",
+    "construction",
+    "masonry",
+    "cmu",
+    "geogrid",
+    "geometry",
+    "typescript"
+  ],
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
